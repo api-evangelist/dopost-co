@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Social media scheduler API. Schedule and publish posts across Instagram, Facebook, TikTok, Pinterest, X (Twitter), and YouTube from a single REST API. Multi-account, multi-network publishing built for solo creators, agencies, and SaaS embedding.
+dopost provides a comprehensive social media scheduling platform that enables users to create, schedule, and publish posts across twelve major networks including Instagram, Facebook, TikTok, Pinterest, X (formerly Twitter), YouTube, LinkedIn, and more. The REST API supports multi‑account management, media asset handling, analytics, and AI‑assisted content generation, catering to solo creators, agencies, and SaaS integrations. Features include unified scheduling, AI‑generated captions, media library integration, detailed reporting, and team collaboration tools, all accessible via secure API endpoints.
 
 **Areas:** Social Media · Scheduling · Publishing · Instagram · Facebook · TikTok · Pinterest · X / Twitter · YouTube · Content Management · REST
 
@@ -72,12 +72,18 @@ Social media scheduler API. Schedule and publish posts across Instagram, Faceboo
 
 Everything profiled for dopost is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dopost-co/](https://apis.io/providers/dopost-co/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (10)
 
 - [dopost Social Media Scheduler API](https://apis.io/apis/dopost-co/dopost-social-media-scheduler-api/) — REST API for scheduling and publishing social posts across Instagram, Facebook, TikTok, Pinterest, X (Twitter), and YouTube. Multi-network, multi-account,…
+- [dopost Social Accounts API](https://apis.io/apis/dopost-co/dopost-co-social-accounts-api/) — Inspect connected social accounts and per-network posting limits.
+- [dopost Analytics API](https://apis.io/apis/dopost-co/dopost-co-analytics-api/) — The Analytics API from dopost, for analytics.
+- [dopost Automations API](https://apis.io/apis/dopost-co/dopost-co-automations-api/) — The Automations API from dopost, for automations.
+- [dopost Bio page API](https://apis.io/apis/dopost-co/dopost-co-bio-page-api/) — The Bio page API from dopost, for bio page.
 - [dopost Media API](https://apis.io/apis/dopost-co/dopost-co-media-api/) — Upload, list, and delete media assets used in posts.
 - [dopost Posts API](https://apis.io/apis/dopost-co/dopost-co-posts-api/) — Schedule, retrieve, reschedule, and delete posts across connected networks.
-- [dopost Social Accounts API](https://apis.io/apis/dopost-co/dopost-co-social-accounts-api/) — Inspect connected social accounts and per-network posting limits.
+- [dopost Public downloads API](https://apis.io/apis/dopost-co/dopost-co-public-downloads-api/) — Unauthenticated, rate-limited by IP.
+- [dopost Recurring posts API](https://apis.io/apis/dopost-co/dopost-co-recurring-posts-api/) — The Recurring posts API from dopost, for recurring posts.
+- [dopost Workspaces API](https://apis.io/apis/dopost-co/dopost-co-workspaces-api/) — The Workspaces API from dopost, for workspaces.
 
 ### Published properties
 
@@ -93,13 +99,21 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Dopost Co Agentic Access](https://apis.io/agentic-access/dopost-co/dopost-co-agentic-access/)
+- [dopost Agentic Access](https://apis.io/agentic-access/dopost-co/dopost-co-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Account](https://apis.io/schemas/dopost-co/account.schema/)
+- [Account](https://apis.io/schemas/dopost-co/dopost-co-account/)
+- [CreateRecurringPostRequest](https://apis.io/schemas/dopost-co/dopost-co-create-recurring-post-request/)
+- [Media](https://apis.io/schemas/dopost-co/dopost-co-media/)
+- [PlatformLimits](https://apis.io/schemas/dopost-co/dopost-co-platform-limits/)
+- [Post](https://apis.io/schemas/dopost-co/dopost-co-post/)
+- [PublishPostRequest](https://apis.io/schemas/dopost-co/dopost-co-publish-post-request/)
+- [Recurrence](https://apis.io/schemas/dopost-co/dopost-co-recurrence/)
+- [Workspace](https://apis.io/schemas/dopost-co/dopost-co-workspace/)
 - [MediaAsset](https://apis.io/schemas/dopost-co/media-asset.schema/)
 - [Post](https://apis.io/schemas/dopost-co/post.schema/)
 
@@ -132,6 +146,12 @@ Postman and Open Collection request collections.
 - [dopost Social Scheduler Media Posts API](https://apis.io/collections/dopost-co/open-dopost-co-posts-api/)
 - [dopost Social Scheduler Media Social Accounts API](https://apis.io/collections/dopost-co/open-dopost-co-social-accounts-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [dopost Openapi Overlay](https://apis.io/overlays/dopost-co/dopost-co-openapi-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -143,27 +163,33 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dopost Co Authentication](https://apis.io/security/dopost-co/dopost-co-authentication/)
-- [Dopost Co Domain Security](https://apis.io/security/dopost-co/dopost-co-domain-security/)
-- [Dopost Co Vulnerability Disclosure](https://apis.io/security/dopost-co/dopost-co-vulnerability-disclosure/)
+- [dopost Authentication](https://apis.io/security/dopost-co/dopost-co-authentication/)
+- [dopost Domain Security](https://apis.io/security/dopost-co/dopost-co-domain-security/)
+- [dopost Vulnerability Disclosure](https://apis.io/security/dopost-co/dopost-co-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [dopost Scopes](https://apis.io/scopes/dopost-co/dopost-co-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dopost Co Plans Pricing](https://apis.io/plans/dopost-co/dopost-co-plans-pricing/)
+- [dopost Plans Pricing](https://apis.io/plans/dopost-co/dopost-co-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dopost Co Rate Limits](https://apis.io/rate-limits/dopost-co/dopost-co-rate-limits/)
+- [dopost Rate Limits](https://apis.io/rate-limits/dopost-co/dopost-co-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dopost Co Finops](https://apis.io/finops/dopost-co/dopost-co-finops/)
+- [dopost Finops](https://apis.io/finops/dopost-co/dopost-co-finops/)
 
 ## Where to find this API
 
@@ -171,23 +197,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://dopost.co/)
 - [Documentation](https://dopost.co/docs/api)
+- [Getting started](https://dopost.co/docs/api/getting-started)
+- [API reference](https://dopost.co/llms.txt)
 - [Pricing](https://dopost.co/pricing)
+- [Support](https://dopost.co/support)
+- [Changelog](https://help.dopost.co/changelog)
 - [Blog](https://dopost.co/blog)
+- [Terms of service](https://dopost.co/terms)
+- [Privacy policy](https://dopost.co/privacy)
+- [Status](https://dopost.co/status)
 
 ## API Evangelist rating
 
-**Kin Score 20.0** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 18.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 5.4 |
+| Contract quality | 5.9 |
 | Contract governance | 13.6 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 46.5** — agent-ready (gated down from agent-native)
+**Agent readiness 50.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +230,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -212,8 +245,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dopost-co/](https://apis.io/providers/dopost-co/).
 
